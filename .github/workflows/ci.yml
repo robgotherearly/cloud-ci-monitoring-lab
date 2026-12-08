@@ -21,6 +21,8 @@ jobs:
           python-version: '3.x'
 
       # Step 3: Run the application
+      - name: Echo Build Message
+        run: echo "Build started successfully!"
       - name: Run application
         run: python app.py
 
